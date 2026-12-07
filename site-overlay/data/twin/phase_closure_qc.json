@@ -1,0 +1,375 @@
+{
+  "source": "ASF ARIA Sentinel-1 GUNW",
+  "closure_tolerance_radians": 3.141592653589793,
+  "interpretation": "Short-baseline phase QC. Reference selected by maximum minimum coherence. Stability, atmospheric residuals and velocity remain untested.",
+  "tiles": [
+    {
+      "track": 28,
+      "tile": "00052E_00021N",
+      "dates": [
+        "20220919",
+        "20221001",
+        "20221013"
+      ],
+      "common_grid_emirate_pixels": 1436043,
+      "common_valid_pixels": 504927,
+      "diagnostic_reference": {
+        "minimum_coherence": 0.9996337890625,
+        "raw_closure_rad": 0.022404909133911133,
+        "labels": [
+          1,
+          1,
+          1
+        ],
+        "longitude": 54.60833229,
+        "latitude": 22.754167165000002
+      },
+      "thresholds": {
+        "0.25": {
+          "coherent": 478903,
+          "common_component": 478903,
+          "raw_closure_pass": 463600,
+          "referenced_closure_pass": 463629
+        },
+        "0.35": {
+          "coherent": 406062,
+          "common_component": 406062,
+          "raw_closure_pass": 399372,
+          "referenced_closure_pass": 399369
+        },
+        "0.5": {
+          "coherent": 315009,
+          "common_component": 315009,
+          "raw_closure_pass": 311690,
+          "referenced_closure_pass": 311692
+        }
+      }
+    },
+    {
+      "track": 28,
+      "tile": "00052E_00023N",
+      "dates": [
+        "20220919",
+        "20221001",
+        "20221013"
+      ],
+      "common_grid_emirate_pixels": 7176617,
+      "common_valid_pixels": 4130744,
+      "diagnostic_reference": {
+        "minimum_coherence": 0.9996034502983093,
+        "raw_closure_rad": -6.301868438720703,
+        "labels": [
+          1,
+          1,
+          1
+        ],
+        "longitude": 54.21666538,
+        "latitude": 24.124167017
+      },
+      "thresholds": {
+        "0.25": {
+          "coherent": 3773425,
+          "common_component": 3722259,
+          "raw_closure_pass": 150439,
+          "referenced_closure_pass": 3512886
+        },
+        "0.35": {
+          "coherent": 3115654,
+          "common_component": 3080080,
+          "raw_closure_pass": 70133,
+          "referenced_closure_pass": 2999516
+        },
+        "0.5": {
+          "coherent": 2613017,
+          "common_component": 2582843,
+          "raw_closure_pass": 37560,
+          "referenced_closure_pass": 2542795
+        }
+      }
+    },
+    {
+      "track": 28,
+      "tile": "00052E_00024N",
+      "dates": [
+        "20220826",
+        "20220907",
+        "20220919"
+      ],
+      "common_grid_emirate_pixels": 2507263,
+      "common_valid_pixels": 24470,
+      "diagnostic_reference": {
+        "minimum_coherence": 0.9977915287017822,
+        "raw_closure_rad": -25.16574501991272,
+        "labels": [
+          3,
+          4,
+          4
+        ],
+        "longitude": 52.314999474000004,
+        "latitude": 24.525000990000002
+      },
+      "thresholds": {
+        "0.25": {
+          "coherent": 21282,
+          "common_component": 9601,
+          "raw_closure_pass": 0,
+          "referenced_closure_pass": 8594
+        },
+        "0.35": {
+          "coherent": 13203,
+          "common_component": 6903,
+          "raw_closure_pass": 0,
+          "referenced_closure_pass": 6692
+        },
+        "0.5": {
+          "coherent": 10206,
+          "common_component": 5630,
+          "raw_closure_pass": 0,
+          "referenced_closure_pass": 5587
+        }
+      }
+    },
+    {
+      "track": 101,
+      "tile": "00050E_00021N",
+      "dates": [
+        "20220924",
+        "20221006",
+        "20221018"
+      ],
+      "common_grid_emirate_pixels": 463,
+      "common_valid_pixels": 0,
+      "diagnostic_reference": null,
+      "thresholds": {
+        "0.25": {
+          "coherent": 0,
+          "common_component": 0,
+          "raw_closure_pass": 0,
+          "referenced_closure_pass": 0
+        },
+        "0.35": {
+          "coherent": 0,
+          "common_component": 0,
+          "raw_closure_pass": 0,
+          "referenced_closure_pass": 0
+        },
+        "0.5": {
+          "coherent": 0,
+          "common_component": 0,
+          "raw_closure_pass": 0,
+          "referenced_closure_pass": 0
+        }
+      }
+    },
+    {
+      "track": 101,
+      "tile": "00050E_00022N",
+      "dates": [
+        "20220924",
+        "20221006",
+        "20221018"
+      ],
+      "common_grid_emirate_pixels": 1718037,
+      "common_valid_pixels": 786429,
+      "diagnostic_reference": {
+        "minimum_coherence": 0.9996335506439209,
+        "raw_closure_rad": 6.297697067260742,
+        "labels": [
+          1,
+          1,
+          1
+        ],
+        "longitude": 51.917498832999996,
+        "latitude": 23.880000448
+      },
+      "thresholds": {
+        "0.25": {
+          "coherent": 765015,
+          "common_component": 756939,
+          "raw_closure_pass": 4600,
+          "referenced_closure_pass": 744981
+        },
+        "0.35": {
+          "coherent": 706411,
+          "common_component": 701166,
+          "raw_closure_pass": 1108,
+          "referenced_closure_pass": 698175
+        },
+        "0.5": {
+          "coherent": 653171,
+          "common_component": 649210,
+          "raw_closure_pass": 385,
+          "referenced_closure_pass": 648261
+        }
+      }
+    },
+    {
+      "track": 101,
+      "tile": "00050E_00024N",
+      "dates": [
+        "20220924",
+        "20221006",
+        "20221018"
+      ],
+      "common_grid_emirate_pixels": 802375,
+      "common_valid_pixels": 26508,
+      "diagnostic_reference": {
+        "minimum_coherence": 0.999083399772644,
+        "raw_closure_rad": -0.011945724487304688,
+        "labels": [
+          1,
+          1,
+          1
+        ],
+        "longitude": 51.760832229,
+        "latitude": 24.23333444
+      },
+      "thresholds": {
+        "0.25": {
+          "coherent": 24567,
+          "common_component": 13794,
+          "raw_closure_pass": 7330,
+          "referenced_closure_pass": 7332
+        },
+        "0.35": {
+          "coherent": 19230,
+          "common_component": 11273,
+          "raw_closure_pass": 6481,
+          "referenced_closure_pass": 6482
+        },
+        "0.5": {
+          "coherent": 16600,
+          "common_component": 10157,
+          "raw_closure_pass": 6039,
+          "referenced_closure_pass": 6039
+        }
+      }
+    },
+    {
+      "track": 130,
+      "tile": "00054E_00021N",
+      "dates": [
+        "20220914",
+        "20220926",
+        "20221008"
+      ],
+      "common_grid_emirate_pixels": 1003779,
+      "common_valid_pixels": 334294,
+      "diagnostic_reference": {
+        "minimum_coherence": 0.9994582533836365,
+        "raw_closure_rad": -1.0600407123565674,
+        "labels": [
+          1,
+          1,
+          1
+        ],
+        "longitude": 54.991666269999996,
+        "latitude": 23.016667060000003
+      },
+      "thresholds": {
+        "0.25": {
+          "coherent": 299011,
+          "common_component": 293700,
+          "raw_closure_pass": 278589,
+          "referenced_closure_pass": 280870
+        },
+        "0.35": {
+          "coherent": 249390,
+          "common_component": 248254,
+          "raw_closure_pass": 242956,
+          "referenced_closure_pass": 243847
+        },
+        "0.5": {
+          "coherent": 229712,
+          "common_component": 229026,
+          "raw_closure_pass": 225852,
+          "referenced_closure_pass": 226347
+        }
+      }
+    },
+    {
+      "track": 130,
+      "tile": "00054E_00023N",
+      "dates": [
+        "20220914",
+        "20220926",
+        "20221008"
+      ],
+      "common_grid_emirate_pixels": 4304722,
+      "common_valid_pixels": 2689713,
+      "diagnostic_reference": {
+        "minimum_coherence": 0.999637246131897,
+        "raw_closure_rad": -0.8768243789672852,
+        "labels": [
+          1,
+          1,
+          1
+        ],
+        "longitude": 55.03916585099999,
+        "latitude": 23.12500115
+      },
+      "thresholds": {
+        "0.25": {
+          "coherent": 2463365,
+          "common_component": 2440793,
+          "raw_closure_pass": 2320825,
+          "referenced_closure_pass": 2340162
+        },
+        "0.35": {
+          "coherent": 2021445,
+          "common_component": 2016339,
+          "raw_closure_pass": 1981728,
+          "referenced_closure_pass": 1989410
+        },
+        "0.5": {
+          "coherent": 1677748,
+          "common_component": 1675579,
+          "raw_closure_pass": 1664040,
+          "referenced_closure_pass": 1665760
+        }
+      }
+    },
+    {
+      "track": 130,
+      "tile": "00054E_00024N",
+      "dates": [
+        "20220914",
+        "20220926",
+        "20221008"
+      ],
+      "common_grid_emirate_pixels": 1685059,
+      "common_valid_pixels": 255470,
+      "diagnostic_reference": {
+        "minimum_coherence": 0.9991733431816101,
+        "raw_closure_rad": -13.583204746246338,
+        "labels": [
+          1,
+          1,
+          1
+        ],
+        "longitude": 54.898332573999994,
+        "latitude": 24.760834229
+      },
+      "thresholds": {
+        "0.25": {
+          "coherent": 246175,
+          "common_component": 239559,
+          "raw_closure_pass": 34,
+          "referenced_closure_pass": 235043
+        },
+        "0.35": {
+          "coherent": 227066,
+          "common_component": 222557,
+          "raw_closure_pass": 0,
+          "referenced_closure_pass": 221637
+        },
+        "0.5": {
+          "coherent": 210780,
+          "common_component": 207109,
+          "raw_closure_pass": 0,
+          "referenced_closure_pass": 206911
+        }
+      }
+    }
+  ]
+}

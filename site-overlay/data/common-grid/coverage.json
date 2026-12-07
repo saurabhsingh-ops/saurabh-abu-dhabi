@@ -1,0 +1,273 @@
+{
+  "crs": "EPSG:32640",
+  "grid_cell_size_m": 100,
+  "shape": [
+    2437,
+    1611
+  ],
+  "eligible_city_land_cells": 1099779,
+  "coverage": {
+    "day": {
+      "valid_cells": 1099048,
+      "coverage_percent": 99.9,
+      "built_cells_with_values": 51247
+    },
+    "night": {
+      "valid_cells": 1099048,
+      "coverage_percent": 99.9,
+      "built_cells_with_values": 51247
+    },
+    "ndvi": {
+      "valid_cells": 1069328,
+      "coverage_percent": 97.2,
+      "built_cells_with_values": 49033
+    },
+    "day_detail": {
+      "valid_cells": 1099741,
+      "coverage_percent": 100.0,
+      "built_cells_with_values": 51326
+    },
+    "ndvi_detail": {
+      "valid_cells": 1098889,
+      "coverage_percent": 99.9,
+      "built_cells_with_values": 51218
+    },
+    "gi": {
+      "valid_cells": 1075154,
+      "coverage_percent": 97.8,
+      "built_cells_with_values": 46416
+    },
+    "los": {
+      "valid_cells": 5280,
+      "coverage_percent": 0.5,
+      "built_cells_with_values": 4057
+    },
+    "air_ssp245_2030": {
+      "valid_cells": 1099779,
+      "coverage_percent": 100.0,
+      "built_cells_with_values": 51334
+    },
+    "surface_ssp245_2030_day": {
+      "valid_cells": 1099048,
+      "coverage_percent": 99.9,
+      "built_cells_with_values": 51247
+    },
+    "surface_ssp245_2030_night": {
+      "valid_cells": 1099048,
+      "coverage_percent": 99.9,
+      "built_cells_with_values": 51247
+    },
+    "air_ssp245_2050": {
+      "valid_cells": 1099779,
+      "coverage_percent": 100.0,
+      "built_cells_with_values": 51334
+    },
+    "surface_ssp245_2050_day": {
+      "valid_cells": 1099048,
+      "coverage_percent": 99.9,
+      "built_cells_with_values": 51247
+    },
+    "surface_ssp245_2050_night": {
+      "valid_cells": 1099048,
+      "coverage_percent": 99.9,
+      "built_cells_with_values": 51247
+    },
+    "air_ssp245_2090": {
+      "valid_cells": 1099779,
+      "coverage_percent": 100.0,
+      "built_cells_with_values": 51334
+    },
+    "surface_ssp245_2090_day": {
+      "valid_cells": 1099048,
+      "coverage_percent": 99.9,
+      "built_cells_with_values": 51247
+    },
+    "surface_ssp245_2090_night": {
+      "valid_cells": 1099048,
+      "coverage_percent": 99.9,
+      "built_cells_with_values": 51247
+    },
+    "air_ssp585_2030": {
+      "valid_cells": 1099779,
+      "coverage_percent": 100.0,
+      "built_cells_with_values": 51334
+    },
+    "surface_ssp585_2030_day": {
+      "valid_cells": 1099048,
+      "coverage_percent": 99.9,
+      "built_cells_with_values": 51247
+    },
+    "surface_ssp585_2030_night": {
+      "valid_cells": 1099048,
+      "coverage_percent": 99.9,
+      "built_cells_with_values": 51247
+    },
+    "air_ssp585_2050": {
+      "valid_cells": 1099779,
+      "coverage_percent": 100.0,
+      "built_cells_with_values": 51334
+    },
+    "surface_ssp585_2050_day": {
+      "valid_cells": 1099048,
+      "coverage_percent": 99.9,
+      "built_cells_with_values": 51247
+    },
+    "surface_ssp585_2050_night": {
+      "valid_cells": 1099048,
+      "coverage_percent": 99.9,
+      "built_cells_with_values": 51247
+    },
+    "air_ssp585_2090": {
+      "valid_cells": 1099779,
+      "coverage_percent": 100.0,
+      "built_cells_with_values": 51334
+    },
+    "surface_ssp585_2090_day": {
+      "valid_cells": 1099048,
+      "coverage_percent": 99.9,
+      "built_cells_with_values": 51247
+    },
+    "surface_ssp585_2090_night": {
+      "valid_cells": 1099048,
+      "coverage_percent": 99.9,
+      "built_cells_with_values": 51247
+    }
+  },
+  "domain": {
+    "name": "Abu Dhabi Municipality",
+    "definition": "Official Abu Dhabi Municipality boundary from ADSDI. The analysis raster uses terrestrial support and retains inventory building locations.",
+    "area_km2": 23041.16,
+    "previous_study_area_km2": 702.7,
+    "official_source_records": 146332,
+    "display_eligible_records": 146229
+  },
+  "built_cells": 51334,
+  "land_mask": "The 100 m grid uses the WorldCover-derived terrestrial mask within the study boundary. Cells containing official building footprints are retained.",
+  "source_flag_codes": {
+    "0": "no data",
+    "1": "Landsat or Sentinel-2 optical composite",
+    "2": "archived MODIS observed",
+    "3": "archived validated model estimate"
+  },
+  "satellite_scene_ids": {
+    "failed_scenes": [],
+    "day": [
+      "LC08_L2SP_160043_20240614_02_T1",
+      "LC08_L2SP_160043_20240716_02_T1",
+      "LC08_L2SP_160044_20240614_02_T1",
+      "LC08_L2SP_160044_20240817_02_T1",
+      "LC08_L2SP_161042_20240605_02_T1",
+      "LC08_L2SP_161042_20240723_02_T1",
+      "LC08_L2SP_161042_20240808_02_T1",
+      "LC08_L2SP_161043_20240605_02_T1",
+      "LC08_L2SP_161043_20240621_02_T1",
+      "LC08_L2SP_161043_20240707_02_T1",
+      "LC08_L2SP_161043_20240808_02_T1",
+      "LC08_L2SP_161044_20240605_02_T1",
+      "LC08_L2SP_161044_20240621_02_T1",
+      "LC08_L2SP_161044_20240707_02_T1",
+      "LC08_L2SP_161044_20240824_02_T1",
+      "LC09_L2SP_160043_20240622_02_T1",
+      "LC09_L2SP_160043_20240724_02_T1",
+      "LC09_L2SP_160043_20240809_02_T1",
+      "LC09_L2SP_160043_20240825_02_T1",
+      "LC09_L2SP_160044_20240622_02_T1",
+      "LC09_L2SP_160044_20240708_02_T1",
+      "LC09_L2SP_160044_20240724_02_T1",
+      "LC09_L2SP_160044_20240825_02_T1",
+      "LC09_L2SP_161042_20240613_02_T1",
+      "LC09_L2SP_161042_20240715_02_T1",
+      "LC09_L2SP_161042_20240816_02_T1",
+      "LC09_L2SP_161043_20240715_02_T1",
+      "LC09_L2SP_161043_20240816_02_T1",
+      "LC09_L2SP_161044_20240715_02_T1",
+      "LC09_L2SP_161044_20240816_02_T1"
+    ],
+    "ndvi": [
+      "S2A_MSIL2A_20240606T064631_R020_T39QZG_20240606T121958",
+      "S2A_MSIL2A_20240606T064631_R020_T39RZH_20240606T122025",
+      "S2A_MSIL2A_20240606T064631_R020_T40QBM_20240606T122128",
+      "S2A_MSIL2A_20240606T064631_R020_T40QCM_20240606T122213",
+      "S2A_MSIL2A_20240606T064631_R020_T40RBN_20240606T122024",
+      "S2A_MSIL2A_20240606T064631_R020_T40RCN_20240606T122038",
+      "S2A_MSIL2A_20240609T065631_R063_T39RYH_20240609T130641",
+      "S2A_MSIL2A_20240616T064631_R020_T39QZF_20240616T125610",
+      "S2A_MSIL2A_20240616T064631_R020_T39QZG_20240616T125234",
+      "S2A_MSIL2A_20240616T064631_R020_T39RZH_20240616T130057",
+      "S2A_MSIL2A_20240616T064631_R020_T40QBM_20240616T125315",
+      "S2A_MSIL2A_20240616T064631_R020_T40QCM_20240616T125921",
+      "S2A_MSIL2A_20240616T064631_R020_T40RBN_20240616T125710",
+      "S2A_MSIL2A_20240706T064631_R020_T40RCN_20240706T121237",
+      "S2A_MSIL2A_20240716T064631_R020_T40QCM_20240716T113932",
+      "S2A_MSIL2A_20240726T064631_R020_T39QZF_20240726T115558",
+      "S2A_MSIL2A_20240726T064631_R020_T39QZG_20240726T115558",
+      "S2A_MSIL2A_20240726T064631_R020_T39RZH_20240726T115558",
+      "S2A_MSIL2A_20240726T064631_R020_T40QBL_20240726T115558",
+      "S2A_MSIL2A_20240726T064631_R020_T40QBM_20240726T115558",
+      "S2A_MSIL2A_20240726T064631_R020_T40QCM_20240726T115558",
+      "S2A_MSIL2A_20240726T064631_R020_T40RBN_20240726T115558",
+      "S2A_MSIL2A_20240726T064631_R020_T40RCN_20240726T115558",
+      "S2A_MSIL2A_20240808T065621_R063_T39QYG_20240808T130850",
+      "S2A_MSIL2A_20240808T065621_R063_T39RZH_20240808T130850",
+      "S2A_MSIL2A_20240808T065621_R063_T39RZJ_20240808T130850",
+      "S2A_MSIL2A_20240808T065621_R063_T40QBM_20240808T130850",
+      "S2A_MSIL2A_20240808T065621_R063_T40RBN_20240808T130850",
+      "S2A_MSIL2A_20240808T065621_R063_T40RBP_20240808T130850",
+      "S2A_MSIL2A_20240815T064621_R020_T39QZG_20240815T114753",
+      "S2A_MSIL2A_20240815T064621_R020_T40QBM_20240815T114753",
+      "S2A_MSIL2A_20240815T064621_R020_T40QCM_20240815T114753",
+      "S2A_MSIL2A_20240815T064621_R020_T40RCN_20240815T114753",
+      "S2A_MSIL2A_20240825T064621_R020_T39QZF_20240825T133350",
+      "S2A_MSIL2A_20240825T064621_R020_T39QZG_20240825T133350",
+      "S2A_MSIL2A_20240825T064621_R020_T39RZH_20240825T133350",
+      "S2A_MSIL2A_20240825T064621_R020_T40QBL_20240825T133350",
+      "S2A_MSIL2A_20240825T064621_R020_T40QBM_20240825T133350",
+      "S2A_MSIL2A_20240825T064621_R020_T40QCM_20240825T133350",
+      "S2A_MSIL2A_20240825T064621_R020_T40RBN_20240825T133350",
+      "S2A_MSIL2A_20240825T064621_R020_T40RCN_20240825T133350",
+      "S2A_MSIL2A_20240828T065621_R063_T39QYG_20240828T121854",
+      "S2A_MSIL2A_20240828T065621_R063_T39QZG_20240828T121854",
+      "S2A_MSIL2A_20240828T065621_R063_T39RYH_20240828T121854",
+      "S2A_MSIL2A_20240828T065621_R063_T39RZH_20240828T121854",
+      "S2A_MSIL2A_20240828T065621_R063_T40QBM_20240828T121854",
+      "S2A_MSIL2A_20240828T065621_R063_T40RBN_20240828T121854",
+      "S2B_MSIL2A_20240604T065619_R063_T39QYG_20240604T110730",
+      "S2B_MSIL2A_20240604T065619_R063_T39RYH_20240604T110737",
+      "S2B_MSIL2A_20240604T065619_R063_T40RBN_20240604T110730",
+      "S2B_MSIL2A_20240611T064629_R020_T39QZF_20240611T111606",
+      "S2B_MSIL2A_20240611T064629_R020_T39QZG_20240611T111601",
+      "S2B_MSIL2A_20240611T064629_R020_T39RZH_20240611T102648",
+      "S2B_MSIL2A_20240611T064629_R020_T40QBL_20240611T102658",
+      "S2B_MSIL2A_20240611T064629_R020_T40QBM_20240611T102659",
+      "S2B_MSIL2A_20240611T064629_R020_T40RCN_20240611T111558",
+      "S2B_MSIL2A_20240621T064629_R020_T39QZG_20240621T114256",
+      "S2B_MSIL2A_20240621T064629_R020_T40QBL_20240621T112551",
+      "S2B_MSIL2A_20240621T064629_R020_T40QBM_20240621T113235",
+      "S2B_MSIL2A_20240624T065629_R063_T39QYG_20240624T103138",
+      "S2B_MSIL2A_20240704T065629_R063_T39QYG_20240705T224359",
+      "S2B_MSIL2A_20240704T065629_R063_T39RYH_20240705T224528",
+      "S2B_MSIL2A_20240704T065629_R063_T39RZH_20240705T224016",
+      "S2B_MSIL2A_20240704T065629_R063_T40RBN_20240705T224244",
+      "S2B_MSIL2A_20240714T065619_R063_T39QYG_20240714T115114",
+      "S2B_MSIL2A_20240714T065619_R063_T39QZG_20240714T115052",
+      "S2B_MSIL2A_20240714T065619_R063_T39RYH_20240714T121530",
+      "S2B_MSIL2A_20240714T065619_R063_T39RZH_20240714T115112",
+      "S2B_MSIL2A_20240714T065619_R063_T39RZJ_20240714T121546",
+      "S2B_MSIL2A_20240714T065619_R063_T40QBM_20240714T113319",
+      "S2B_MSIL2A_20240714T065619_R063_T40RBN_20240714T104330",
+      "S2B_MSIL2A_20240714T065619_R063_T40RBP_20240714T115949",
+      "S2B_MSIL2A_20240721T064629_R020_T39QZF_20240721T111650",
+      "S2B_MSIL2A_20240721T064629_R020_T39QZG_20240721T112625",
+      "S2B_MSIL2A_20240721T064629_R020_T40QBL_20240721T111940",
+      "S2B_MSIL2A_20240721T064629_R020_T40QBM_20240721T113157",
+      "S2B_MSIL2A_20240724T065629_R063_T39QZG_20240724T103526",
+      "S2B_MSIL2A_20240724T065629_R063_T40QBM_20240724T103526",
+      "S2B_MSIL2A_20240813T065629_R063_T39QZG_20240813T121221",
+      "S2B_MSIL2A_20240820T064629_R020_T39QZF_20240820T110253",
+      "S2B_MSIL2A_20240820T064629_R020_T40QBL_20240820T110253",
+      "S2B_MSIL2A_20240823T065619_R063_T39RYH_20240823T113539",
+      "S2B_MSIL2A_20240823T065619_R063_T39RZH_20240823T113539",
+      "S2B_MSIL2A_20240823T065619_R063_T40RBN_20240823T113539"
+    ]
+  }
+}
